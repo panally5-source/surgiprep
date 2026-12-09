@@ -49,6 +49,21 @@ https://panally5-source.github.io/surgiprep/
 - JavaScript: Interactive features and functionality.
 - GitHub Pages: Hosting the interactive webpage.
 
+## WordPress Implementation
+
+The WordPress website was created using the Assembler theme
+and the WordPress block editor.
+
+Heading, paragraph, image, button, and list blocks were used
+to organize educational content and customize the website.
+
+The interactive webpage was published through GitHub Pages
+and connected to WordPress using the Get Started button.
+
+## GitHub Repository
+
+https://github.com/panally5-source/surgiprep
+
 ## File Structure
 
 - index.html: Main appointment preparation webpage.
