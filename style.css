@@ -1,0 +1,224 @@
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f8;
+    color: #243746;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    margin: 10px 0 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #164e63;
+}
+
+h3 {
+    color: #164e63;
+}
+
+/* Content sections */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5e7;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+/* Appointment checklist */
+.checklist label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f0fdfa;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #0f766e;
+}
+
+/* Progress bar */
+progress {
+    width: 100%;
+    height: 24px;
+    accent-color: #0f766e;
+}
+
+#progressText {
+    font-weight: bold;
+    color: #0f766e;
+}
+
+/* Text entry fields */
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #a8b8bd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #115e59;
+}
+
+button:focus-visible,
+textarea:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.reset {
+    background-color: #475569;
+}
+
+.reset:hover {
+    background-color: #334155;
+}
+
+/* Generated summary */
+#summary {
+    background-color: #f0fdfa;
+    border-left: 4px solid #0f766e;
+    padding: 20px;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* Disclaimer */
+.disclaimer {
+    background-color: #e8eef2;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #164e63;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}
+
+/* Printable appointment summary */
+@media print {
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    .intro,
+    .disclaimer,
+    button,
+    .card:not(:has(#summary)) {
+        display: none;
+    }
+
+    .card {
+        border: none;
+        box-shadow: none;
+    }
+
+    #summary {
+        background-color: white;
+        border: none;
+    }
+}
