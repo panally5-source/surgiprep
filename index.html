@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurgiPrep | Appointment Preparation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SurgiPrep</h1>
+        <p>Prepare for Your Appointment with Confidence</p>
+        <a href="https://surgiprephealth.wordpress.com/">
+            Back to Homepage
+        </a>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Appointment Preparation Tool</h2>
+            <p>Use this interactive tool to organize your
+                information and prepare for your upcoming
+                orthopedic or surgical appointment.</p>
+        </section>
+
+        <section class="card">
+            <h2>1. Appointment Checklist</h2>
+            <p>Check off each item as you complete it.</p>
+
+            <div class="checklist">
+                <label>
+                    <input type="checkbox" class="task">
+                    Prepare a list of current medications
+                </label>
+
+                <label>
+                    <input type="checkbox" class="task">
+                    Gather relevant medical records
+                </label>
+
+                <label>
+                    <input type="checkbox" class="task">
+                    Write down symptoms and concerns
+                </label>
+
+                <label>
+                    <input type="checkbox" class="task">
+                    Prepare questions for your provider
+                </label>
+
+                <label>
+                    <input type="checkbox" class="task">
+                    Bring identification and insurance information
+                </label>
+            </div>
+
+            <h3>Your Preparation Progress</h3>
+
+            <progress id="progressBar" value="0" max="100"
+                aria-label="Appointment preparation progress">
+            </progress>
+
+            <p id="progressText" aria-live="polite">
+                0% completed
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Symptoms and Concerns</h2>
+
+            <label for="symptoms">
+                What symptoms or concerns would you like
+                to discuss with your provider?
+            </label>
+
+            <textarea id="symptoms" rows="5"
+                placeholder="Enter your symptoms or concerns here...">
+            </textarea>
+        </section>
+
+        <section class="card">
+            <h2>3. Questions for Your Provider</h2>
+
+            <p>Consider asking your provider about:</p>
+
+            <ul>
+                <li>What are my treatment options?</li>
+                <li>Will I need surgery?</li>
+                <li>What are the potential risks and benefits?</li>
+                <li>How long will recovery take?</li>
+            </ul>
+
+            <label for="questions">Your personal questions:</label>
+
+            <textarea id="questions" rows="5"
+                placeholder="Enter your questions here...">
+            </textarea>
+        </section>
+
+        <section class="card">
+            <h2>4. Your Appointment Summary</h2>
+
+            <p>Generate a summary of your preparation
+                to bring to your appointment.</p>
+
+            <button type="button" onclick="generateSummary()">
+                Generate Summary
+            </button>
+
+            <div id="summary" aria-live="polite" hidden></div>
+
+            <div class="actions">
+                <button type="button" onclick="printSummary()">
+                    Print Summary
+                </button>
+
+                <button type="button" class="reset"
+                    onclick="resetTool()">
+                    Reset Tool
+                </button>
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <h3>Privacy and Medical Disclaimer</h3>
+
+            <p>Information entered into this tool is not
+                submitted to a server or stored by SurgiPrep.
+                Avoid entering personal identifiers.</p>
+
+            <p>This tool is for educational purposes only
+                and does not replace professional medical advice.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SurgiPrep | Patient Education</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
